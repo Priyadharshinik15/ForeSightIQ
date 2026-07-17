@@ -1,4 +1,4 @@
-# 🚀 ForeSightIQ
+#  ForeSightIQ
 ### AI-Powered Marketing Decision Intelligence Platform
 
 > **Predict. Simulate. Decide. Optimize.**
